@@ -1,0 +1,100 @@
+ body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #111;
+            color: white;
+        }
+
+        /* Header */
+        .header {
+            background-color: #222;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            color: #ff5e00;
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+        .navbar a:hover {
+            color: #ff5e00;
+        }
+
+        /* Sections */
+        .section {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+        .merch img {
+            width: 150px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        hr {
+            width: 60%;
+            border: 1px solid #444;
+            margin: 20px auto;
+        }
+
+         
+        .song-section {
+            text-align: center;
+            padding: 25px;
+        }
+
+        audio {
+            margin: 15px;
+        }
+
+        hr {
+            width: 60%;
+            border: 1px solid #444;
+            margin: 25px auto;
+        }
+
+        /* General Page Style */
+
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff5e00;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 8px;
+}
+button:hover {
+    background-color: #ff8e3d;
+}
+
+
+
